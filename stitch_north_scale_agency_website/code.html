@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="da"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>North Scale | Architectural Digital Growth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#2a2a2a",
+                        "primary": "#abc7ff",
+                        "primary-fixed": "#d7e2ff",
+                        "surface-tint": "#abc7ff",
+                        "on-error-container": "#ffdad6",
+                        "primary-container": "#1a3a6b",
+                        "on-secondary-container": "#c7deff",
+                        "on-surface-variant": "#c4c6d0",
+                        "tertiary-container": "#003e64",
+                        "on-tertiary-fixed-variant": "#004a77",
+                        "surface-bright": "#3a3939",
+                        "inverse-on-surface": "#313030",
+                        "secondary": "#a0caff",
+                        "outline": "#8e909a",
+                        "on-background": "#e5e2e1",
+                        "on-primary": "#0c2f60",
+                        "on-secondary-fixed": "#001c37",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed-variant": "#00497e",
+                        "inverse-surface": "#e5e2e1",
+                        "on-surface": "#e5e2e1",
+                        "surface": "#131313",
+                        "on-tertiary": "#003354",
+                        "inverse-primary": "#415e91",
+                        "surface-container-highest": "#353534",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary-container": "#0063a9",
+                        "on-tertiary-fixed": "#001d33",
+                        "secondary-fixed": "#d2e4ff",
+                        "surface-variant": "#353534",
+                        "on-primary-container": "#89a5dd",
+                        "tertiary-fixed-dim": "#98cbff",
+                        "on-primary-fixed-variant": "#284678",
+                        "tertiary-fixed": "#cee5ff",
+                        "surface-dim": "#131313",
+                        "secondary-fixed-dim": "#a0caff",
+                        "background": "#131313",
+                        "surface-container": "#201f1f",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary": "#98cbff",
+                        "primary-fixed-dim": "#abc7ff",
+                        "on-error": "#690005",
+                        "outline-variant": "#43474f",
+                        "on-tertiary-container": "#3facff",
+                        "on-primary-fixed": "#001b3f",
+                        "on-secondary": "#003259",
+                        "error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #131313; color: #e5e2e1; }
+        .glass-nav { background: rgba(19, 19, 19, 0.6); backdrop-filter: blur(20px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface overflow-x-hidden selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-nav">
+<div class="flex justify-between items-center px-6 md:px-12 py-6 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-2">
+<img alt="North Scale Logo" class="h-8 w-auto" data-alt="Minimalist abstract geometric logo representing a north star or scale in sleek blue and white line art" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWbGFmsldOcR7tcVZoVrfMiEe6E07h65QI1HwZ5LCa70Ea3foIPSXo4cjvdZGBlX94X97PjK9zuESl3E6AaQY4kqJKWAlY155rGyHUfqNfFIFXLmmMPJvQqRc7TKMb5WYCTbc_T7Nq5xtXBkbF8e1dq9Dycah3Ewy5LSyFbkYyq6q_WQ3u5HtljuzYuAm5t7vRTftWTQAJ301xk7wDCFES1OzLYYX9FSIRb650FoPQQG6EW6T1HLbVjYTdQMT4JPwcQtROtgewnpTu"/>
+<span class="text-xl font-bold tracking-tighter text-primary">North Scale</span>
+</div>
+<div class="hidden md:flex gap-10">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-bold text-sm tracking-tight" href="#services">Work</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-bold text-sm tracking-tight" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-bold text-sm tracking-tight" href="#team">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-bold text-sm tracking-tight" href="#team">Team</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-bold text-sm tracking-tight" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold text-sm transition-transform active:scale-95 hover:shadow-[0_0_20px_rgba(171,199,255,0.3)]">
+                Get Started
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center justify-center pt-24 px-6 bg-[#0a0a0a]">
+<div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 50% 50%, #1a3a6b 0%, transparent 70%);"></div>
+<div class="max-w-[1000px] text-center z-10">
+<span class="inline-block px-4 py-1.5 mb-8 border border-outline-variant/30 rounded-full text-[0.75rem] uppercase tracking-[0.2em] font-medium text-primary">
+                Digital Arkitektur &amp; Vækst
+            </span>
+<h1 class="text-5xl md:text-8xl font-bold tracking-tighter leading-[0.95] mb-8 text-on-surface">
+                Vi skaber vækst – <br/><span class="text-primary italic">ikke bare synlighed</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto mb-12 leading-relaxed">
+                Vi hjælper virksomheder med strategi, indhold og annoncering på sociale medier – så du kan fokusere på din forretning.
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<a class="bg-primary-container text-on-primary-container px-10 py-5 rounded-full font-bold text-base transition-all hover:brightness-110 active:scale-95 shadow-xl" href="#services">
+                    Se vores services
+                </a>
+<a class="border border-outline-variant/50 text-on-surface px-10 py-5 rounded-full font-bold text-base transition-all hover:bg-surface-container hover:border-primary active:scale-95" href="#contact">
+                    Kontakt os
+                </a>
+</div>
+</div>
+</header>
+<!-- Services Section -->
+<section class="py-32 px-6 md:px-12 bg-surface" id="services">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-xl">
+<h2 class="text-sm uppercase tracking-widest text-primary mb-4 font-bold">Vores Services</h2>
+<h3 class="text-4xl md:text-6xl font-bold tracking-tight text-on-surface leading-tight">
+                        Ekspertise der flytter <br/>grænserne for din forretning.
+                    </h3>
+</div>
+<div class="text-on-surface-variant max-w-sm pb-2">
+                    Vi kombinerer data med kreativitet for at skabe resultater, der ikke bare ser godt ud, men konverterer.
+                </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group p-10 bg-surface-container-low border border-primary-container/30 rounded-xl transition-all duration-500 hover:bg-surface-container hover:translate-y-[-8px]">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="rocket_launch">rocket_launch</span>
+<h4 class="text-2xl font-bold text-on-surface mb-4">TikTok &amp; Social Media Marketing</h4>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                        Dominér de moderne platforme med organisk rækkevidde og præcis annoncering rettet mod din målgruppe.
+                    </p>
+<div class="h-[1px] w-full bg-outline-variant/20 group-hover:bg-primary transition-colors"></div>
+</div>
+<!-- Card 2 -->
+<div class="group p-10 bg-surface-container-low border border-primary-container/30 rounded-xl transition-all duration-500 hover:bg-surface-container hover:translate-y-[-8px]">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="web">web</span>
+<h4 class="text-2xl font-bold text-on-surface mb-4">Hjemmesideudvikling</h4>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                        Lynhurtige, konverterende web-oplevelser bygget på fundamentet af nordisk minimalisme og moderne tech.
+                    </p>
+<div class="h-[1px] w-full bg-outline-variant/20 group-hover:bg-primary transition-colors"></div>
+</div>
+<!-- Card 3 -->
+<div class="group p-10 bg-surface-container-low border border-primary-container/30 rounded-xl transition-all duration-500 hover:bg-surface-container hover:translate-y-[-8px]">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="psychology">psychology</span>
+<h4 class="text-2xl font-bold text-on-surface mb-4">AI-assisteret Indholdsproduktion</h4>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                        Skalér din indholdsproduktion uden at miste sjælen. Vi bruger AI til at optimere workflow og kvalitet.
+                    </p>
+<div class="h-[1px] w-full bg-outline-variant/20 group-hover:bg-primary transition-colors"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Us Section (Trust Points) -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-lowest">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="flex flex-col items-start gap-6">
+<div class="w-16 h-16 rounded-full bg-primary-container/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="architecture">architecture</span>
+</div>
+<h4 class="text-xl font-bold text-on-surface">Skræddersyet strategi</h4>
+<p class="text-on-surface-variant leading-relaxed">Ingen standardløsninger. Vi bygger din vækstplan fra bunden baseret på dine unikke mål og markedsvilkår.</p>
+</div>
+<div class="flex flex-col items-start gap-6">
+<div class="w-16 h-16 rounded-full bg-primary-container/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="query_stats">query_stats</span>
+</div>
+<h4 class="text-xl font-bold text-on-surface">Data-drevet optimering</h4>
+<p class="text-on-surface-variant leading-relaxed">Vi gætter ikke. Vi analyserer hver interaktion for at maksimere dit afkast og sikre kontinuerlig skalering.</p>
+</div>
+<div class="flex flex-col items-start gap-6">
+<div class="w-16 h-16 rounded-full bg-primary-container/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="forum">forum</span>
+</div>
+<h4 class="text-xl font-bold text-on-surface">Gennemsigtig kommunikation</h4>
+<p class="text-on-surface-variant leading-relaxed">Du er aldrig i tvivl. Vi leverer klare rapporter og er i tæt dialog om hver eneste krone investeret.</p>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-32 px-6 md:px-12 bg-surface" id="team">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-20 text-center max-w-2xl mx-auto">
+<h2 class="text-sm uppercase tracking-[0.3em] text-primary mb-4 font-bold">Menneskerne bag</h2>
+<h3 class="text-4xl md:text-5xl font-bold tracking-tight text-on-surface">Mød dine vækstpartnere</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-[1000px] mx-auto">
+<!-- Member 1 -->
+<div class="group">
+<div class="aspect-[4/5] overflow-hidden rounded-xl mb-6 grayscale hover:grayscale-0 transition-all duration-700">
+<img alt="Valdemar Nørgaard Gregersen" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Professional portrait of Valdemar Nørgaard Gregersen, young man with textured hair in a dark zip-up jacket." src="https://lh3.googleusercontent.com/aida/ADBb0ugXlh_ys6kj_dBzhow6lLhEvbifQHkSiEhWRP_2iyQrIFKnw4ArMnuH4eFD54J0G1DGLel6tqmHRrKzh1B7a0R5_pUOXlGuX8b2Z0XAmzMHokEGS6VHliKDRrzsrKvy5NBqWF3KZg4qJM3R4q5AXoXHllWExyR9Ye7TqUpZmokLmKmuPSn5xOnzj_HR_vELNFLwDVywYyH77k3Rhw5cGAdw4jKNRAFOMtk9QnEB_fcLFeYvkDM7f4cEgWYWt_xq8QcwjXsWBkzHlcY"/>
+</div>
+<div class="text-center">
+<h4 class="text-2xl font-bold text-on-surface">Valdemar Nørgaard Gregersen</h4>
+<p class="text-primary font-medium tracking-wide uppercase text-xs mt-2">Partner &amp; Strateg</p>
+</div>
+</div>
+<!-- Member 2 -->
+<div class="group">
+<div class="aspect-[4/5] overflow-hidden rounded-xl mb-6 grayscale hover:grayscale-0 transition-all duration-700">
+<img alt="Matti Byrgesen Hansen" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Professional portrait of a young team member, blonde hair, minimalist aesthetic" src="https://lh3.googleusercontent.com/aida/ADBb0ugj8jCYNkITCuFvtjX9GvQPN9ahQlYVv6U0FNvcYbpGgZmXe9i1jVc0T-GABQybQqMicRMFM64b_ILmQo-9fwRlNCY4xuxfi5JEtLHg5SbohjF0Jp07BV9SYYdilnSLqZQwF89-duJBHSU9KL-J_wOlazd9OPupxEa9q4w8FZn4xEWVGgBhYFVGYV-v8zgtIiJNz5fu1xupth1yp8VtgcXggyLPpo-VcgJlSSXvIlQM4O2XAwV5c3Va0hEoJ16PI1-oHsP-E8xEiNE"/>
+</div>
+<div class="text-center">
+<h4 class="text-2xl font-bold text-on-surface">Matti Byrgesen Hansen</h4>
+<p class="text-primary font-medium tracking-wide uppercase text-xs mt-2">Partner &amp; Kreativ Direktør</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-lowest overflow-hidden relative">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary-container/10 blur-[120px] rounded-full"></div>
+<div class="max-w-[1440px] mx-auto relative z-10">
+<div class="flex flex-col gap-16">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="p-12 bg-surface border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary mb-6 block text-4xl" data-icon="format_quote" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="text-xl md:text-2xl font-light text-on-surface leading-relaxed mb-8 italic">
+                            "North Scale har fuldstændig ændret måden vi tænker digital marketing på. Vores ROAS er steget med 45% på blot tre måneder."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center font-bold text-primary">JS</div>
+<div>
+<p class="font-bold text-on-surface">Jens Sørensen</p>
+<p class="text-sm text-on-surface-variant">CEO, TechVantage</p>
+</div>
+</div>
+</div>
+<div class="p-12 bg-surface border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary mb-6 block text-4xl" data-icon="format_quote" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="text-xl md:text-2xl font-light text-on-surface leading-relaxed mb-8 italic">
+                            "Det er sjældent man finder et bureau, der rent faktisk forstår arkitekturen bag en skalerbar forretning. Vi føler os i trygge hænder."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center font-bold text-primary">ML</div>
+<div>
+<p class="font-bold text-on-surface">Mette Larsen</p>
+<p class="text-sm text-on-surface-variant">Marketing Manager, Nordic Design</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 px-6 md:px-12 bg-surface" id="contact">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24">
+<div>
+<h2 class="text-sm uppercase tracking-widest text-primary mb-6 font-bold">Kontakt os</h2>
+<h3 class="text-4xl md:text-6xl font-bold tracking-tight text-on-surface leading-tight mb-8">
+                    Lad os bygge din <br/><span class="text-primary italic">næste vækstrejse</span>
+</h3>
+<p class="text-on-surface-variant text-lg mb-12 max-w-md">
+                    Vi er altid klar på en uforpligtende snak om dit projekt og dine ambitioner.
+                </p>
+<div class="space-y-6">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+</div>
+<a class="text-xl font-bold text-on-surface hover:text-primary transition-colors" href="tel:+4542739600">+45 42 73 96 00</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+</div>
+<a class="text-xl font-bold text-on-surface hover:text-primary transition-colors" href="mailto:agency@northscale.eu">agency@northscale.eu</a>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 md:p-12 rounded-2xl border border-primary-container/10">
+<form class="space-y-8">
+<div class="relative group">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 py-4 text-on-surface focus:ring-0 focus:border-secondary transition-colors placeholder:text-on-surface-variant/50" placeholder="Navn" type="text"/>
+</div>
+<div class="relative group">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 py-4 text-on-surface focus:ring-0 focus:border-secondary transition-colors placeholder:text-on-surface-variant/50" placeholder="Email" type="email"/>
+</div>
+<div class="relative group">
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/40 py-4 text-on-surface focus:ring-0 focus:border-secondary transition-colors placeholder:text-on-surface-variant/50 resize-none" placeholder="Besked" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-full font-bold text-lg hover:brightness-110 transition-all active:scale-95 mt-8">
+                        Send besked
+                    </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/10">
+<div class="max-w-[1440px] mx-auto px-6 md:px-12 py-20">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 mb-20">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-2">
+<img alt="North Scale Logo" class="h-10 w-auto" data-alt="Minimalist abstract geometric logo representing a north star or scale in sleek blue and white line art" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwuEt37-b94rzd2-WA6FTGJfrhm9Vw7K-EDyeTUV6vgQe94ZuHrzGs3Ff_70c3pR2y-oGsffUNX-yvmfjUjS3QyhVtSTLpiAyrLCaH5Dkh3aT4MFaBYIgCi7AgD96GdaMPhFn-eDg6y0CorffMJ6va11whH32isJT57x6fzDWZXj_4_XJcakvenLfk1UCsQRXTJBJ2Husf9PWornnuumFi3rLkn3tMa5LMjCUu2mIMruhiKUi3oecvHwaP_cceIKvaGPF3kF9ozwD7"/>
+<span class="text-2xl font-black text-primary tracking-tighter">North Scale</span>
+</div>
+<p class="text-on-surface-variant text-sm max-w-xs tracking-wide">
+                        Digital arkitektur der transformerer visioner til mærkbare resultater.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium" href="#">Instagram</a>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-outline-variant/5">
+<p class="text-on-surface-variant/50 text-xs tracking-widest uppercase">
+                    © 2026 North Scale. Architectural Digital Growth.
+                </p>
+<div class="mt-4 md:mt-0 flex items-center gap-2 text-on-surface-variant/50">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] uppercase tracking-widest">Available for new projects</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Scroll Indicator -->
+<div class="fixed bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50 md:hidden">
+<div class="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent"></div>
+</div>
+</body></html>
